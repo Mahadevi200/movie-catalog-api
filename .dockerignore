@@ -1,0 +1,13 @@
+__pycache__
+*.pyc
+.pytest_cache
+.coverage
+coverage.xml
+tests/
+.git
+.github
+.gitignore
+README.md
+.venv
+venv
+.env
